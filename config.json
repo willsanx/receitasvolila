@@ -1,0 +1,42 @@
+{
+  "_readme": "Edite os valores abaixo para atualizar o conteúdo da página sem mexer no HTML/CSS. Este arquivo é espelhado dentro de script.js (const CONFIG) para a página funcionar direto, sem precisar de servidor. Se editar aqui, copie o mesmo conteúdo para o topo do script.js. Depois de hospedar (Netlify/Hostinger), editar só este arquivo já basta.",
+
+  "brand": {
+    "name": "Cucas da Vó Lila"
+  },
+
+  "checkout": {
+    "_readme": "Cole aqui o link do checkout do produto na Cakto.",
+    "checkout_url": "https://pay.cakto.com.br/37xbws9_1011497"
+  },
+
+  "pricing": {
+    "price": 17.90,
+    "value_anchor": 37.00
+  },
+
+  "urgency": {
+    "badge_text": "Oferta de lançamento",
+    "end_date_iso": "2026-08-20T23:59:59-03:00",
+    "note": "Esse valor de lançamento é por tempo limitado — depois volta ao preço cheio.",
+    "_readme": "Defina uma data real que você vai cumprir. Não reinicie o contador a cada visita."
+  },
+
+  "testimonials": {
+    "_readme": "IMPORTANTE: preencha só com depoimentos reais, depois que tiver os primeiros retornos. Enquanto os itens abaixo tiverem [colchetes], a seção fica oculta automaticamente no site.",
+    "items": [
+      { "name": "[nome da sua cliente]", "quote": "[cole aqui o depoimento real depois do lançamento]", "rating": 5 },
+      { "name": "[nome da sua cliente]", "quote": "[cole aqui o depoimento real depois do lançamento]", "rating": 5 },
+      { "name": "[nome da sua cliente]", "quote": "[cole aqui o depoimento real depois do lançamento]", "rating": 5 }
+    ]
+  },
+
+  "faq": [
+    { "q": "O que é cuca, afinal?", "a": "Cuca é um bolo de origem alemã (do termo 'Kuchen'), muito tradicional no Sul do Brasil. Tem uma massa fofinha, tipo pão doce, coberta por uma farofa crocante de manteiga, açúcar e farinha — e geralmente leva alguma fruta, como banana, uva ou maçã." },
+    { "q": "É um livro físico ou digital?", "a": "100% digital. Você recebe um PDF que pode ler no celular, tablet ou computador, e também pode imprimir se preferir." },
+    { "q": "Preciso de ingredientes difíceis de achar?", "a": "Não. Todos os ingredientes são simples, encontrados em qualquer mercado — farinha, fermento biológico, manteiga, açúcar e a fruta de sua escolha." },
+    { "q": "Preciso saber fazer massa com fermento?", "a": "Não precisa de experiência prévia. Cada receita traz o passo a passo completo da massa e da farofa, do jeito que sempre dá certo." },
+    { "q": "Como recebo depois de comprar?", "a": "Na hora. Assim que o pagamento é aprovado, o link de acesso chega no seu e-mail em poucos minutos." },
+    { "q": "E se eu não gostar?", "a": "Você tem 7 dias de garantia incondicional. Se não for pra você, devolvemos 100% do valor, sem perguntas." }
+  ]
+}
